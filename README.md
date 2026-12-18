@@ -6,7 +6,6 @@
 
 **Competition:** Graduate Management Consulting Association (GMCA) Fall Case Competition · December 2026  
 **Result:** 🥈 2nd place  
-**Team:** Driven by Data (Navya Siddiqui, Sidra Bharmal, Shagun Malhotra, Sayana Bogati)  
 **My role:** Built the quantitative evidence, success metrics (KPIs) and financial impact.
 
 <picture>
